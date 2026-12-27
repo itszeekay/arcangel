@@ -2,7 +2,11 @@
 
 #include <sycl/ext/oneapi/backend/level_zero.hpp>
 
+#ifdef _WIN32
+#include "compat_win.h"
+#else
 #include <dlfcn.h>
+#endif
 
 #include <algorithm>
 #include <cstdlib>
